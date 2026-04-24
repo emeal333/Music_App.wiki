@@ -1,0 +1,1 @@
+Google slides presentation can be found [here](https://docs.google.com/presentation/d/16JmxRY4haex7ngvSIzLMpegRb1tx9u4Ba-CyOSaTHuE/edit?usp=sharing)
